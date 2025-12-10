@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gallery</title>
+    <style>
+        .gallery-slider {
+    width: 100%;
+    overflow: hidden;
+    margin-top: 50px;
+    background-color: beige;
+}
+
+.gallery-track {
+    display: flex;
+    gap: 30px;
+    animation: scrollMove 20s linear infinite;
+}
+
+.gallery-track img {
+    width: 330px;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: transform 0.4s ease;
+}
+
+/* Zoom animation on hover */
+.gallery-track img:hover {
+    transform: scale(1.2);
+}
+
+/* Right-to-left moving animation */
+@keyframes scrollMove {
+    0% {
+        transform: translateX(100%);   /* start from right */
+    }
+    100% {
+        transform: translateX(-100%);  /* move to left */
+    }
+}
+
+    </style>
+</head>
+<body>
+    
+   <div class="gallery-slider">
+    <div class="gallery-track">
+        <img src="images/gallery1.jpg">
+        <img src="images/gallery2.jpg">
+        <img src="images/gallery3.jpg">
+        <img src="images/gallery4.jpg">
+        <img src="images/gallery5.jpg">
+    </div>
+</div>
+
+    </div>
+</body>
+</html>

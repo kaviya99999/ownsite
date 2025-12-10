@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Page</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        nav {
+            width: 100%;
+            height: 86px;
+            background-color: white;
+            color: black;
+            display: flex;
+            align-items: center;
+
+        }
+
+        nav img {
+            width: 296px;
+            height: auto;
+        }
+
+        nav ul {
+            display: flex;
+            width: 100%;
+            list-style: none;
+            gap: 30px;
+            margin-left: auto;
+            justify-content: flex-end;
+        }
+
+        nav ul li {
+            cursor: pointer;
+        }
+
+
+        /* corrected nav-1 */
+        .nav-1 {
+            display: flex;
+            width: 1505px;
+            height: 89px;
+            padding: 20px;
+            background-color: whitesmoke;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .nav-1 h1 {
+            margin-right: 476px;
+        }
+
+        .nav-1 ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .nav-1 ul li {
+            cursor: pointer;
+            padding: 10px 15px;
+        }
+
+        .active-tab {
+            border-bottom: 3px solid #0078ff;
+            font-weight: bold;
+        }
+
+        header {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            color: silver;
+            padding: 20px 0;
+        }
+
+        .body {
+            display: flex;
+            padding-top: 80px;
+            padding-bottom: 80px;
+            width: 100%;
+            height: 999px;
+            margin-left: 30px;
+            margin-right: 30px;
+        }
+
+        .firsthalf {
+            width: 70%;
+            padding-right: 70px;
+            height: 985px;
+            margin-left: 108px;
+        }
+
+        .firsthalf input,
+        button {
+            width: 80%;
+            padding: 10px;
+            margin-bottom: 15px;
+        }
+
+        button {
+            background-color: black;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .secondhalf {
+            background-color: whitesmoke;
+            width: 70%;
+            padding-top: 78px;
+            text-align: center;
+            height: 500px;
+        }
+
+        .secondhalf img {
+            width: 100%;
+            max-width: 150px;
+            height: auto;
+        }
+
+        /* .secondhalf img {
+            width: 130px;
+            height: 114px;
+        } */
+
+        .bottom {
+            width: 1520px;
+            height: 87px;
+            margin-bottom: 50px;
+        }
+
+
+        .tab-content {
+            display: none;
+        }
+
+        #career {
+            display: none;
+        }
+
+
+
+
+        .wholepage {
+            display: flex;
+            width: 100%;
+            margin-top: 5%;
+        }
+
+        .part1 {
+            width: 50%;
+
+            padding-left: 140px;
+        }
+
+        .part2 {
+            width: 50%;
+            display: flex;
+
+            flex-wrap: wrap;
+        }
+
+        .part2 div {
+            width: 50%;
+            text-align: center;
+        }
+
+        .part2 img {
+            width: 111px;
+            height: 108px;
+        }
+
+        .view {
+            display: flex;
+            width: 100%;
+            margin-top: 5%;
+        }
+
+        .sspage1 {
+            width: 50%;
+
+            padding-left: 140px;
+        }
+
+        .sspage2 {
+            width: 50%;
+            margin-left: 125px;
+        }
+
+        .sspage2 img {
+            width: 426px;
+            height: 520px;
+        }
+
+        .overall {
+            display: flex;
+            width: 100%;
+            margin-top: 5%;
+        }
+
+        .partners1 {
+            width: 50%;
+
+            padding-left: 140px;
+        }
+
+        .partners2 {
+            width: 50%;
+            margin-left: 125px;
+        }
+
+        .partners2 img {
+            width: 426px;
+            height: 520px;
+        }
+
+        .rating {
+            display: flex;
+            justify-content: center;
+            margin-top: 40px;
+
+        }
+
+        pre {
+            text-align: center;
+            white-space: normal;
+            font-size: 16px;
+        }
+
+        .body-bottom {
+            background-color: #f4f4f4;
+            padding: 50px 20px;
+            text-align: center;
+            width: 1520px;
+            height: 456px;
+        }
+
+        .body-bottom img {
+            width: 200px;
+            height: auto;
+        }
+
+        .end {
+            display: flex;
+            justify-content: space-around;
+            padding: 40px 20px;
+            height: 308px;
+        }
+
+        .finish {
+
+
+            padding: 20px;
+            width: 1500px;
+            height: 187px;
+        }
+
+        .ended {
+            float: right;
+            width: 187px;
+            margin-bottom: 25px;
+            display: flex;
+
+        }
+
+        .ended i {
+            margin-left: 20px;
+        }
+
+        button {
+            border: 2px solid orangered;
+            color: orangered;
+            background-color: white;
+            width: 220px;
+            height: 38px;
+            border-radius: 10px;
+            font-weight: bolder;
+
+        }
+
+
+        .finish ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav ul li:hover {
+            color: orange;
+            cursor: pointer;
+        }
+
+        .nav-1 ul li:hover {
+            color: orange;
+            cursor: pointer;
+        }
+
+
+
+        .whatsapp {
+            position: fixed;
+            bottom: 70px;
+            left: 20px;
+            background: #25D366;
+            color: white;
+            padding: 15px;
+            border-radius: 50%;
+            font-size: 30px;
+            cursor: pointer;
+            z-index: 1000;
+        }
+
+        .running-text {
+            width: 100%;
+            overflow: hidden;
+            white-space: nowrap;
+            background: goldenrod;
+            /* optional */
+            padding: 10px 0;
+            /* optional */
+        }
+
+        .running-text p {
+            display: inline-block;
+            padding-left: 100%;
+            font-size: 20px;
+            /* you can change */
+            color: #333;
+            /* you can change */
+            animation: moveText 12s linear infinite;
+        }
+
+        @keyframes moveText {
+            from {
+                transform: translateX(0%);
+            }
+
+            to {
+                transform: translateX(-100%);
+            }
+        }
+
+        #home-video-box {
+            width: 100%;
+            height: 750px;
+            position: relative;
+            /* IMPORTANT */
+            overflow: hidden;
+            margin: 0 auto;
+            margin-top: 20px;
+
+        }
+
+        #bg-video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            position: absolute;
+            /* Make video background */
+            top: 0;
+            left: 0;
+            z-index: 0;
+            /* Behind content */
+        }
+
+        .content {
+            position: absolute;
+            /* Show content ON TOP of the video */
+            top: 50%;
+            /* Center vertically */
+            left: 50%;
+            /* Center horizontally */
+            transform: translate(-50%, -50%);
+            z-index: 2;
+            /* Above the video */
+            color: white;
+            text-align: center;
+        }
+
+
+
+
+
+        .banner {
+            display: none;
+            width: 100%;
+        }
+
+        .nav-1,
+        .running-text,
+        .banner {
+            display: none;
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .mainpro {
+            background-color: #f1e7f1;
+            color: black;
+            width: 100%;
+
+        }
+
+        .mainpro h1 {
+            text-align: center;
+            padding-top: 60px;
+            margin-top: inherit;
+        }
+
+        .mainpage {
+            display: flex;
+            flex-wrap: wrap;
+            width: 100%;
+            justify-content: space-between;
+
+
+
+        }
+
+        .first {
+            width: 40%;
+            padding: 65px;
+        }
+
+        .first img {
+            width: 78px;
+            height: 78px;
+        }
+
+        p {
+            line-height: 1.6;
+            font-size: 18px;
+            /* increase or decrease as needed */
+        }
+
+        /* Popup Background */
+        .popup {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.6);
+            z-index: 9999;
+        }
+
+        /* Popup Box */
+        .popup-content {
+            width: 380px;
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            margin: 10% auto;
+            position: relative;
+        }
+
+        /* Close Button */
+        .close-btn {
+            position: absolute;
+            top: 5px;
+            right: 12px;
+            font-size: 30px;
+            cursor: pointer;
+        }
+
+        /* Inputs */
+        .popup-content input,
+        .popup-content textarea {
+            width: 91%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+
+        /* Send Button */
+        .popup-content button {
+            width: 100%;
+            background: orange;
+            border: none;
+            padding: 14px;
+            color: white;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .popup-content button:hover {
+            background: orangered;
+        }
+
+        #userInput {
+            height: 36px;
+        }
+
+        .chatbot {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #25d366;
+            color: white;
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 28px;
+            text-decoration: none;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+            cursor: pointer;
+            z-index: 9999;
+        }
+
+        .chat-box {
+            width: 300px;
+            height: 380px;
+            position: fixed;
+            bottom: 90px;
+            right: 20px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+            display: none;
+            flex-direction: column;
+            z-index: 9999;
+        }
+
+        .chat-header {
+            background: #25d366;
+            color: white;
+            padding: 10px;
+            font-weight: bold;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .chat-body {
+            flex: 1;
+            padding: 10px;
+            overflow-y: auto;
+            background: #f0f0f0;
+        }
+
+        .chat-footer {
+            display: flex;
+            padding: 10px;
+        }
+
+        /* 📱 MOBILE VIEW */
+        @media (max-width: 768px) {
+
+            nav ul {
+                display: none;
+                /* hide menu */
+            }
+
+            nav img {
+                width: 180px;
+            }
+
+            /* BODY SECTIONS */
+            .wholepage,
+            .view,
+            .overall,
+            .body,
+            .mainpage {
+                flex-direction: column;
+                width: 100%;
+                padding: 10px;
+            }
+
+            /* Images auto fit */
+            img {
+                width: 100%;
+                height: auto;
+            }
+
+            .firsthalf,
+            .secondhalf,
+            .part1,
+            .part2,
+            .sspage1,
+            .sspage2,
+            .partners1,
+            .partners2 {
+                width: 100%;
+                margin: 0;
+                padding: 10px;
+            }
+
+            /* Chatbot adjust */
+            .chat-box {
+                width: 90%;
+                right: 5%;
+            }
+        }
+    </style>
+</head>
+<script>
+    function openTab(tabId, tabElement) {
+        // Hide home section (video)
+        document.getElementById("home-section").style.display = "none";
+
+        // Hide all tab content
+        document.querySelectorAll(".tab-content")
+            .forEach(c => c.style.display = "none");
+
+        // Show selected tab
+        document.getElementById(tabId).style.display = "block";
+
+        // Remove highlight from all tabs
+        document.querySelectorAll(".nav-1 ul li")
+            .forEach(t => t.classList.remove("active-tab"));
+
+        // Highlight clicked tab
+        tabElement.classList.add("active-tab");
+    }
+
+    function showHome() {
+        // Show video + home text
+        document.getElementById("home-section").style.display = "block";
+
+        // Hide all tab content
+        document.querySelectorAll(".tab-content")
+            .forEach(c => c.style.display = "none");
+
+        // Remove active highlight from ABOUT US tabs
+        document.querySelectorAll(".nav-1 ul li")
+            .forEach(t => t.classList.remove("active-tab"));
+    }
+    function showCompany() {
+        // Hide Home
+        document.getElementById("home-section").style.display = "none";
+
+        // Show ABOUT US image
+        document.querySelector(".banner").style.display = "block";
+
+        // Show tab bar
+        document.querySelector(".nav-1").style.display = "flex";
+
+        // Show running text
+        document.querySelector(".running-text").style.display = "block";
+
+        // Hide all tab contents
+        document.querySelectorAll(".tab-content").forEach(c => c.style.display = "none");
+
+        // Show OVERVIEW by default
+        document.getElementById("overview").style.display = "block";
+
+        // Set active style
+        document.querySelectorAll(".nav-1 ul li")
+            .forEach(t => t.classList.remove("active-tab"));
+
+        document.querySelector(".nav-1 ul li").classList.add("active-tab");
+    }
+
+    function ShowContact() {
+        document.getElementById("contactPopup").style.display = "block";
+    }
+
+    function CloseContact() {
+        document.getElementById("contactPopup").style.display = "none";
+    }
+    function openChat() {
+        document.getElementById("chatBox").style.display = "flex";
+    }
+
+    function closeChat() {
+        document.getElementById("chatBox").style.display = "none";
+    }
+
+    function checkEnter(event) {
+        if (event.key === "Enter") {
+            sendMessage();
+        }
+    }
+
+    function sendMessage() {
+        let input = document.getElementById("userInput");
+        let msg = input.value.trim();
+        if (msg === "") return;
+
+        let chatBody = document.getElementById("chatBody");
+
+        chatBody.innerHTML += `<div class="user-message">${msg}</div>`;
+        input.value = "";
+
+        setTimeout(() => {
+            chatBody.innerHTML += `<div class="bot-message">Thanks! I will get back to you.</div>`;
+            chatBody.scrollTop = chatBody.scrollHeight;
+        }, 700);
+    }
+
+
+</script>
+
+
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <img src="images/logo_k2b.png" alt="K2B Logo" />
+        <ul>
+            <li onclick="showHome()">HOME</li>
+
+            <li onclick="showCompany()">OUR COMPANY</li>
+            <!-- <li>OUR EXPERTISE</li>
+            <li>BLOG</li> -->
+            <li onclick="ShowContact()">CONTACT US</li>
+
+
+
+            <li><mark>GET A QUOTE</mark></li>
+            <li>
+                <a href="tel:+919940322709"><i class="fa-solid fa-phone"></a></i>
+            </li>
+            <li><i class="fa-solid fa-share-nodes"></i></li>
+        </ul>
+    </nav>
+    <!-- Popup Contact Form -->
+    <div id="contactPopup" class="popup">
+        <div class="popup-content">
+
+            <span class="close-btn" onclick="CloseContact()">&times;</span>
+
+            <h2>Contact Us</h2>
+
+            <form action="https://formsubmit.co/kaviyae81@gmail.com" method="POST">
+
+                <!-- Disable Captcha -->
+                <input type="hidden" name="_captcha" value="false">
+
+                <input type="text" name="name" placeholder="Your Name" required>
+
+                <input type="email" name="email" placeholder="Your Email" required>
+
+                <textarea name="message" placeholder="Your Message" required></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </div>
+    <div id="home-section">
+        <div id="home-video-box">
+            <video autoplay loop muted playsinline id="bg-video">
+                <source src="images/vedioclip.mp4" type="video/mp4">
+            </video>
+
+            <div class="content">
+                <h1><span>Website Design.</span> <span>UI/UX Solutions.</span> <span>Web Application Development.</span>
+                </h1>
+                <h3>We create digital experience for</h3>
+                <h3 class="boldtext" id="bubble">startups</h3>
+                <button>Discuss your project</button>
+            </div>
+        </div>
+        <div>
+            <div class="mainpro">
+                <h1>Our Expertise</h1>
+                <div class="mainpage">
+                    <div class="first">
+                        <img src="images/image1.png">
+                        <h3>Web Application Development</h3>
+                        <p>Websites and web apps are playing a vital role in every business and brand of all industries.
+                            K2B
+                            Solutions concentrates more on developing creative websites and applications that are
+                            end-to-end
+                            functional. With an experienced team of quality developers, we are well packed to deliver a
+                            perfect web application of your choice.</p>
+                    </div>
+                    <div class="first">
+                        <img src="images/image2.png">
+                        <h3>Website Design</h3>
+                        <p>Website designs are going crazy as this modern day art is considered to be the first
+                            attraction
+                            of every visitor to a particular web page. K2B Solutions - a web design company with its
+                            creative team of master designers - crafts every website with the world-class artistry and
+                            outstanding design. We want the website design to speak to the customers/clients directly.
+                        </p>
+                    </div>
+                    <div class="first">
+                        <img src="images/image3.png">
+                        <h3>UI Solutions</h3>
+                        <p>Users are the primary source of any business and to satisfy their need is the main goal for
+                            any
+                            business. When it comes to the digital world, the user interface should be a perfect cut as
+                            it
+                            attracts the users. At K2B Solutions, we practice to be the best in whatever we design and
+                            develop. We concentrate more on the interface to help convert users into profitable
+                            customers.
+                        </p>
+                    </div>
+                    <div class="first">
+                        <img src="images/image4.png">
+                        <h3>UX Solutions & Branding</h3>
+                        <p>Designs are the first element that attracts the users. K2B Solutions specializes in creative
+                            design that is sure to make heads turn around. It has a team of experienced designers who
+                            are
+                            imaginative enough to bring your business ideas to life. Our designers are not only
+                            attractive
+                            but also informative with the recent trends incorporation.</p>
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+
+        </div>
+    </div>
+
+
+
+    <img src="images/K2B-Solutions-Team.jpg" alt="Team" class="banner">
+
+
+
+
+    <!-- SECOND NAV -->
+    <div class="nav-1">
+        <h1>About us</h1>
+        <ul>
+            <li onclick="openTab('overview', this)">OVERVIEW</li>
+            <li onclick="openTab('skillset', this)">OUR SKILLSET</li>
+            <li onclick="openTab('partners', this)">OUR PARTNERS</li>
+            <li onclick="openTab('career', this)" class="active-tab">CAREERS</li>
+
+        </ul>
+    </div>
+    <div class="running-text">
+        <p>We’re looking for talented people who are ready to apply these qualities</p>
+    </div>
+
+
+
+    <!-- OVERVIEW TAB -->
+    <div id="overview" class="tab-content">
+        <div class="wholepage">
+            <div class="part1">
+                <h1>we are self paced</h1>
+                <p>K2B Solutions is a web design and application development company serving the industry since 2005.
+                    Headquartered in Chennai, India, our team is a perfect blend of creative designers, expert web
+                    developers and qualified digital marketers. Skilled professionals from various backgrounds and
+                    experience levels help us drive enterprise-grade solutions.
+
+                <p>Since our inception, we have come a long way in offering flawless solutions for multi-faceted
+                    business
+                    requirements. Our Journey has been incredible and we thrive to provide a wide range of digital
+                    solutions
+                    for startups and enterprises. We are not only a company that performs but also a company that learns
+                    the
+                    newest happenings to help our customers be on top. Backed by flexible methodology and innovative
+                    technologies, our team swiftly adapt to changes in our client’s requirements so that projects are
+                    delivered.</p>
+
+                <p>We have come a long way in helping businesses with digital transformation. From big names to
+                    small-to-medium-sized enterprises, we apply exactly the same attention to detail in our application
+                    development process. We support</p>
+                </p>
+                <ul>
+                    <li><b>Startups</b> We synergise startups to grow in this competitive world</li>
+                    <li><b>Enterprises </b> We empower businesses to achieve their digital transformation</li>
+                    <li><b>Non-profit </b>We help those who help others as we know the value of non-profits</li>
+                    <li><b>Government </b> We support government agencies and public sectors adapt to the digital age
+                        for
+                        better civic participation</li>
+                </ul>
+            </div>
+            <div class="part2">
+                <div>
+                    <img src="images/image1.png">
+                    <h3>18+</h3>
+                    <p>Years experience in digital technologies</p>
+                </div>
+                <div>
+                    <img src="images/image2.png">
+                    <h3>75+</h3>
+                    <p>Technical Engineers</p>
+                </div>
+                <div>
+                    <img src="images/image3.png">
+                    <h3>300+</h3>
+                    <p>Satisfied clientele in world</p>
+                </div>
+                <div>
+                    <img src="images/image4.png">
+                    <h3>5000+</h3>
+                    <p>Projects in Web</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- OUR SKILLSET TAB -->
+    <div id="skillset" class="tab-content" style="display:none;">
+        <div class="view">
+            <div class="sspage1">
+                <h1>We are in the trend.</h1>
+                <p>Our dynamic team consists of multifaceted professionals who employ cutting edge technology and
+                    ingenious
+                    design to deliver out of the box solutions. The expertise our team possess embraces latest and most
+                    effective web, and software development technologies. With a team of dedicated developers who have
+                    deep
+                    knowledge of latest development syntaxes and trends, we bring innovative ideologies to the table. We
+                    are
+                    expert in the following and are never limited to.</p>
+                <h3>Open Platform Framework Web 2.0 Applications</h3>
+                <ul>
+                    <li>Scripting Technologies using PHP (CodeIgniter Framework) along with Ajax, JQUERY, JavaScript and
+                        AngularJS.</li>
+                    <li>Ecommerce Solutions using Magento and Shopify.</li>
+                    <li>Content management system using WordPress, Cakephp, Smarty, Drupal, and so on.</li>
+
+                </ul>
+                <h3>Web based expertise</h3>
+                <ul>
+                    <li>HTML5, CSS3, JQUERY.</li>
+                </ul>
+                <h2>Design Expertise</h2>
+                <ul>
+                    <li>Graphic design: Adobe Photoshop, Adobe Illustrator CS, Coral Draw, etc.</li>
+                    <li>Macromedia products like Dreamweaver, Flash, Director.</li>
+                    <li>Foundation, Bootstrap</li>
+                </ul>
+                <h2>Database Servers</h2>
+                <ul>
+                    <li>MySQL, MS Access, Oracle, SQL Server 6.x, and above.</li>
+                </ul>
+
+            </div>
+            <div class="sspage2">
+                <img src="images/expertise-1.png">
+            </div>
+        </div>
+
+
+    </div>
+
+    <!-- OUR PARTNERS TAB -->
+    <div id="partners" class="tab-content" style="display:none;  ">
+        <div class="overall">
+            <div class="partners1">
+                <h1>We are easy in nature. </h1>
+                <p>We partner with the best. </p>
+                <p>Our purpose is to push the boundaries of technology to deliver robust solutions to our clients.
+                    That’s why we only partner with leading names in the industry. Not only does this help us to meet
+                    our standard of excellence, but it also lets us stay competitive in a rapidly changing industry.
+                    These are our trusted allies.</p>
+                <ul>
+                    <li>Microsoft</li>
+                    <li>Adobe</li>
+                    <li>Fortinet</li>
+                    <li>Ubuntu</li>
+                    <li>Amazon Web Server</li>
+                    <li>Kaspersky</li>
+                </ul>
+            </div>
+            <div class="partners2">
+                <img src="images/partners_right_new.jpg">
+            </div>
+        </div>
+    </div>
+
+    </div>
+
+    <!-- CAREERS TAB (Your existing content goes here) -->
+    <div id="career" class="tab-content">
+        <!-- Paste your career form & content here -->
+        <div class="body">
+            <div class="firsthalf">
+                <h1>We are a team of lovely members.</h1>
+                <h3>Creative! Passionate! Driven to succeed!</h3>
+                <pre>We’re looking for talented people who are ready...</pre>
+
+                <h4>Your Name</h4>
+                <input type="text" placeholder="Enter your name" />
+
+                <h4>Your Email Address</h4>
+                <input type="text" placeholder="Enter your email" />
+
+                <h4>Phone Number</h4>
+                <input type="text" placeholder="Enter your phone number" />
+
+                <h4>Qualification</h4>
+                <input type="text" placeholder="Enter your qualification" />
+
+                <h4>Experience</h4>
+                <input type="text" placeholder="Enter your experience" />
+
+                <h4>Applying For</h4>
+                <input type="text" placeholder="Enter position" />
+
+                <h4>Verification Code</h4>
+                <input type="text" placeholder="Enter code" />
+
+                <button>Grab your opportunity</button>
+            </div>
+
+            <div class="secondhalf">
+                <img src="images/search.png">
+                <h2>CURRENT OPENINGS</h2>
+                <hr>
+                <h4>PHP Developer</h4>
+                <h4>UI Developer</h4>
+            </div>
+        </div>
+    </div>
+    <!-- BOTTOM DETAILS -->
+    <a href="company.html">see more...</a>
+    <div class="bottom">
+        <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+        </div>
+        <pre>Rewarded <mark>4.7</mark> out of 5 for K2B Solutions by <mark>200+</mark> Clients<br>
+over <mark>3000+</mark> projects</pre>
+    </div>
+
+    <div class="body-bottom">
+        <img src="images/sprite.png" alt="Logo">
+        <h1>Ready to create the next big thing?</h1>
+        <p>Work with us and turn your idea into a reality.</p>
+        <a href="https://www.k2bindia.com/contact-us/"><button>Contact Us Today</button></a>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="end">
+        <div>
+            <h2><b>Web Application Development</b></h2>
+            <p>Custom Web Application</p>
+            <p>CMS Development</p>
+            <p>E-commerce Website Design & Development</p>
+        </div>
+
+        <div>
+            <h2><b>Website Design</b></h2>
+            <p>Responsive Web Design</p>
+            <p>Mobile Website Design</p>
+        </div>
+
+        <div>
+            <h2><b>Web Services</b></h2>
+            <p>UX Solutions & Branding</p>
+            <p>UI Solutions</p>
+            <p>Accelerated Mobile Pages (AMP)</p>
+            <p>Startup Business Solutions</p>
+            <p>Managed Services</p>
+        </div>
+    </div>
+
+    <hr>
+
+    <div class="finish">
+        <ul>
+            <li>Home</li>
+            <li>|</li>
+            <li>About</li>
+            <li>|</li>
+            <li>Services</li>
+            <li>|</li>
+            <li>Careers</li>
+            <li>|</li>
+            <li>Blog</li>
+            <li>|</li>
+            <li>Contact Us</li>
+            <li>|</li>
+            <li>Sitemap</li>
+            <li>|</li>
+            <li>RSS feed</li>
+        </ul>
+
+        <div class="ended">
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-linkedin-in"></i>
+            <i class="fa-brands fa-google-plus-g"></i>
+            <i class="fa-regular fa-p"></i>
+        </div>
+
+        <h4 style="padding-left: 39px;">Website Designed by K2B Solutions - Web Design and Application Development
+            Company © 2025</h4>
+    </div>
+    <!-- WHATSAPP FLOATING BUTTON -->
+    <a href="https://wa.me/9940322709" class="whatsapp" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+    <!-- chatbot -->
+
+    <div class="chatbot" onclick="openChat()">
+        <i class="fa-solid fa-comment"></i>
+    </div>
+    <div id="chatBox" class="chat-box">
+        <div class="chat-header">
+            Chat Support
+            <span class="close-chat" onclick="closeChat()">✖</span>
+        </div>
+
+        <div class="chat-body" id="chatBody">
+            <div class="bot-message">Hello! How can I help you?</div>
+        </div>
+
+        <div class="chat-footer">
+            <input type="text" id="userInput" placeholder="Type a message..." onkeydown="checkEnter(event)">
+            <button onclick="sendMessage()">Send</button>
+        </div>
+    </div>
+
+
+    <!-- Hidden Contact Form -->
+    <div id="contactFormBox" style="display:none;">
+        <form action="https://formsubmit.co/YOUR_EMAIL@gmail.com" method="POST">
+
+            <!-- FormSubmit required -->
+            <input type="hidden" name="_captcha" value="false">
+
+            <input type="text" name="name" placeholder="Your Name" required><br>
+            <input type="email" name="email" placeholder="Your Email" required><br>
+            <textarea name="message" placeholder="Your Message" required></textarea><br>
+            <button type="submit">Send</button>
+
+        </form>
+    </div>
+
+
+
+
+
+</body>
+
+</html>
